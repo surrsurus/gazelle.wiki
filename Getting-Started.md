@@ -17,4 +17,4 @@ By running `./di file_path` deercode can interpret files with the .deer extensio
 
 ## Documentation
 
-Want to see what deercode offers? View the docs here!
+Want to see what deercode offers? View the docs [here](https://github.com/surrsurus/deercode/wiki/Documentation)!
