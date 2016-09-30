@@ -28,8 +28,11 @@ deercode as builtin mathematical operations. As a matter of fact, if the python 
 
 Here are some example functions 
 Addition: `(+ 1 2 3 4) => 10`
+
 Absolute value: `(abs -1) => 1`
+
 Sine: `(sin (/ pi 2) => 1.0` (Pi is a default constant)
+
 Floor: `(floor 1.1) => 1`
 
 ## Builtin-functions
