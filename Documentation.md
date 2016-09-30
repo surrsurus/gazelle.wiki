@@ -32,9 +32,11 @@ Addition: `(+ 1 2 3 4) => 10`
 
 Absolute value: `(abs -1) => 1`
 
-Sine: `(sin (/ pi 2) => 1.0` (Pi is a default constant)
+Sine: `(sin (/ pi 2) => 1.0` (pi is a default constant)
 
 Floor: `(floor 1.1) => 1`
+
+Logarithms: `(log e) => 1.0` (e is a default constant)
 
 ## Builtin-functions
 
