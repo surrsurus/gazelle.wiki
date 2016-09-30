@@ -90,6 +90,11 @@ Returns false
 
 Define a global variable
 
+### Grange
+`(grange int)` or `(grange int int)`
+
+Get a list of numbers from 0 to int or int to int depending on arguments
+
 ### If
 `(if expression if_true if_false)`
 
