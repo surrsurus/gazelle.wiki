@@ -2,3 +2,5 @@
 Welcome to the deercode wiki!
 
 Check out the getting started guide to begin your deercode adventure!
+
+Or jump right into the [documentation](https://github.com/surrsurus/deercode/wiki/Documentation)!
