@@ -29,6 +29,21 @@ Returns boolean and for arguments
 
 Appends an atom to any list
 
+### Car
+`(car list)`
+
+Extract first element of list
+
+### Cdr
+`(cdr list)`
+
+Extract everything that's not the first element of a list
+
+### Cons
+`(cons (atom atom atom ... atom))`
+
+Create a list
+
 ### Deer
 `(deer can be anything)`
 
