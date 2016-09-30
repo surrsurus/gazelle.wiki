@@ -26,7 +26,8 @@ Running `(curry 5 4 3)` will multiply the first two numbers and add the third, r
 ## Mathematical Operations
 deercode as builtin mathematical operations. As a matter of fact, if the python `math` module has it, deercode has it as well. This makes deercode particularly good at math by default.
 
-Here are some example functions 
+Here are some example functions:
+
 Addition: `(+ 1 2 3 4) => 10`
 
 Absolute value: `(abs -1) => 1`
