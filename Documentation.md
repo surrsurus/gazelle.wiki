@@ -12,7 +12,16 @@ Code comments are created with the `#` function. A comment looks like
 The documentation refers heavily to 'atoms' which is simply deercode's way of referring to strings, ints, or floats. An atom is in a sense, just a variable or constant that's not a function (yet).
 
 ## Recursion
-deercode is capable of recursion. Take a look at the `lamb` function for defining lambdas and recursive functions.
+deercode is capable of recursion. Take a look at the `lamb` function for defining lambdas and recursive functions. A recursive function can be defined like:
+
+    (set fib (lamb (n) (if (< n 2) 1 (+ (fib (- n 1)) (fib (- n 2))))))
+
+## Currying
+The following is an example of currying in deercode:
+
+    (set curry (lamb (a b c) (+ c ((lamb (a b) (* a b)) a b)))
+
+Running `(curry 5 4 3)` will multiply the first two numbers and add the third, resulting in 23. This nesting can continue down as far as you'd like.
 
 ### Mathematical Operations
 deercode as builtin mathematical operations. As a matter of fact, if the python `math` module has it, deercode has it as well. This makes deercode particularly good at math by default.
