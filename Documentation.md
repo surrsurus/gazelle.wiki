@@ -1,4 +1,6 @@
 # Documentation
+# NOTE: This is HIGHLY out of date. Proceed at own risk.
+
 Here is a breakdown of all builtin functions of Gazelle
 
 # Basic Overview
