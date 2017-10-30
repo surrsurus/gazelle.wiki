@@ -1,30 +1,27 @@
 # Documentation
-Here is a breakdown of all builtin functions of deercode
+Here is a breakdown of all builtin functions of Gazelle
 
 # Basic Overview
 
 ## How to comment
-Code comments are created with the `#` function. A comment looks like
+Code comments are created with `;`. A comment looks like
 
-    (# I'm a comment!)
-
-## What's an atom?
-The documentation refers heavily to 'atoms' which is simply deercode's way of referring to strings, ints, or floats. An atom is in a sense, just a variable or constant that's not a function (yet).
+    `;; Comment`
 
 ## Recursion
-deercode is capable of recursion. Take a look at the `lamb` function for defining lambdas and recursive functions. A recursive function can be defined like:
+Gazelle is capable of recursion. Take a look at the `lamb` function for defining anonymous functions. A recursive function can be defined like:
 
-    (set fib (lamb (n) (if (< n 2) 1 (+ (fib (- n 1)) (fib (- n 2))))))
+    (deffib (lamb (n) (if (< n 2) 1 (+ (fib (- n 1)) (fib (- n 2))))))
 
 ## Currying
 The following is an example of currying in deercode:
 
-    (set curry (lamb (a b c) (+ c ((lamb (a b) (* a b)) a b)))
+    (def curry (lamb (a b c) (+ c ((lamb (a b) (* a b)) a b)))
 
-Running `(curry 5 4 3)` will multiply the first two numbers and add the third, resulting in 23. This nesting can continue down as far as you'd like.
+Running `(curry 5 4 3)` will multiply the first two numbers and add the third, resulting in 23. This nesting can continue down as far as you'd like. Most mathematical operators curry by default.
 
 ## Mathematical Operations
-deercode as builtin mathematical operations. As a matter of fact, if the python `math` module has it, deercode has it as well. This makes deercode particularly good at math by default.
+Gazelle has builtin mathematical operations. It inherits functions from Python's `math` module, so if it exists there, it exists in Gazelle
 
 Here are some example functions:
 
@@ -65,10 +62,10 @@ Extract everything that's not the first element of a list
 
 Create a list
 
-### Deer
-`(deer can be anything)`
+### Display
+`(Display "can be anything")`
 
-Prints out the line in its entirety without evaluating
+Prints out the rest of the expression
 
 ### Even?
 `(even? int)`
