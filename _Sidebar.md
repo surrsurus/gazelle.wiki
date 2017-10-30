@@ -1,9 +1,9 @@
-[Home](https://github.com/surrsurus/deercode/wiki)
+[Home](https://github.com/surrsurus/gazelle/wiki)
 
-## Using deercode
-[Documentation](https://github.com/surrsurus/deercode/wiki/Documentation)
+## Using Gazelle
+[Documentation](https://github.com/surrsurus/gazelle/wiki/Documentation)
 
-[Getting Started](https://github.com/surrsurus/deercode/wiki/Getting-Started)
+[Getting Started](https://github.com/surrsurus/gazelle/wiki/Getting-Started)
 
-## Contributing to deercode
-[Contributing](https://github.com/surrsurus/deercode/wiki/Contributing)
+## Contributing to Gazelle
+[Contributing](https://github.com/surrsurus/gazelle/wiki/Contributing)
