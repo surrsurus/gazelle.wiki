@@ -7,3 +7,5 @@
 
 ## Contributing to Gazelle
 [Contributing](https://github.com/surrsurus/gazelle/wiki/Contributing)
+
+[Code Quality Guidelines](https://github.com/surrsurus/gazelle/wiki/Pull-Request-Code-Quality-Guidelines)
