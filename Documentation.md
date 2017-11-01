@@ -1,4 +1,3 @@
-# Documentation
 Gazelle contains many built-in procedures and a standard library that prove to provide a very broad range of things a Gazelle programmer can use without needing to define any new procedures.
 
 # Type System
