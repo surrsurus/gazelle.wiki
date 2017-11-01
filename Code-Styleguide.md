@@ -1,4 +1,4 @@
-Gazelle by default tends to force it's conventions upon the user, however there are some stylistic things to be aware of.
+Gazelle has some very loose conventions and optional syntactic sugar. For the best looking result, adhere to the following guide.
   
   1. Use 2 Space Indentation
       - This might be a contentious topic, and therefore this one can be enforced as you see fit. However, all `.gel` files associated with this repository will follow it.
