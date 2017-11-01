@@ -10,4 +10,4 @@ When coding for Gazelle please make sure your code adheres to the following:
 - Use line comments above functions to describe what objects they operate on and return
 - Use docstring comments under your class definition to describe what the class does
 - single-quotes > double-quotes. Use single quotes where you can.
-- Keep everything neatly spaced in `stdenv.py` and make sure there is documentation for each non-mathematical function for in the wiki
+- Keep everything neatly spaced in `stdenv.py` and make sure there is documentation for each non-mathematical function for in the [documentation wiki page](https://github.com/surrsurus/gazelle/wiki/Documentation)
