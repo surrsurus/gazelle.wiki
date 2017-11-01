@@ -5,6 +5,8 @@
 
 [Documentation](https://github.com/surrsurus/gazelle/wiki/Documentation)
 
+[Style Guide](https://github.com/surrsurus/gazelle/wiki/Code-Styleguide)
+
 ## Contributing to Gazelle
 [Contributing](https://github.com/surrsurus/gazelle/wiki/Contributing)
 
