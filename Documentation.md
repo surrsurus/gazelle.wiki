@@ -484,7 +484,7 @@ The `and` macro is provided as a part of the standard library, much like in comm
 - `(and #f #f) => #f`
 - `(and #f #t) => #f`
 
-#Weird Behavior
+# Weird Behavior
 
 Gazelle has some weird behavior, though it is well defined when and where this behavior occurs. This behavior is an artefact of how Gazelle is implemented in Python 2. The symbols `#t` and `#f` while being equivalent to Python's `True` and `False` values, are *also* the equivalent to the numbers 1 and 0 respectively. 
 
