@@ -1,5 +1,7 @@
 Gazelle contains many built-in procedures and a standard library that prove to provide a very broad range of things a Gazelle programmer can use without needing to define any new procedures.
 
+***Currently up to date with release v0.1. Things may have changed between the master branch and the past release.***
+
 # Type System
 
 In Gazelle, there are 3 fundamental types.
