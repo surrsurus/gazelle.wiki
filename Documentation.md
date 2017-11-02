@@ -496,7 +496,12 @@ Therefore you can do some amusing things.
 
 It should be explicitly stated that you should not be using `#t` and `#f` as integer values, this is behavior that should be avoided rather than embraced.
 
+# Still Needs Documenting
 
+Gazelle is under development and these procedures do not have documentation yet.
 
-
+- `unquote`
+- `unquotesplicing`
+- `quasiquote`
+- `while`
 
