@@ -2,7 +2,7 @@ Gazelle is extremely simple to get up and running. Here's how.
 
 ## Setting up the interpreter
 
-Firstly, you'll need to download the Gazelle interpreter. You can download the master branch from the main page [here](https://github.com/surrsurus/gazelle/), and then clicking the "Clone or Download" button to get a .zip file.
+Firstly, you'll need to download the Gazelle interpreter. You can download the latest release [here](https://github.com/surrsurus/gazelle/releases), and then clicking the `.zip` or `.tar.gz` options.
 
 *If you don't have python installed, you'll need that too.* Download Python 2 [here](https://www.python.org/downloads/).
 
